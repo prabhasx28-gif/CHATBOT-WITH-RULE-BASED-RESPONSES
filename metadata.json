@@ -1,0 +1,6 @@
+{
+  "name": "Chatbot with Rule-Based Responses",
+  "description": "A pristine, high-fidelity interactive chatbot user interface design mockup, offering a real-time guided sandbox to preview, test, and adapt conversational widgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
